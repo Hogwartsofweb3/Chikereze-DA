@@ -90,7 +90,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ isDark }) => {
               </div>
               <div className="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400 ml-1">
                 <MapPin size={13} className="text-cyan-600 dark:text-cyan-400" />
-                <span>Owerri, Imo State, Nigeria</span>
+                <span>Nigeria</span>
               </div>
             </div>
 

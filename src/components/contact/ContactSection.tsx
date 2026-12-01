@@ -74,7 +74,7 @@ export const ContactSection: React.FC = () => {
                   Timothy John Chikereze
                 </h3>
                 <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-                  Data Analyst &amp; Business Intelligence Specialist based in Owerri, Nigeria. Open to remote, hybrid, and onsite global opportunities.
+                  Data Analyst &amp; Business Intelligence Specialist based in Nigeria. Open to remote, hybrid, and onsite global opportunities.
                 </p>
               </div>
 
@@ -119,7 +119,7 @@ export const ContactSection: React.FC = () => {
                   </div>
                   <div>
                     <div className="text-[10px] text-slate-500 uppercase font-mono">Location</div>
-                    <div className="text-slate-700 dark:text-slate-300 font-medium">Owerri, Imo State, Nigeria (WAT / GMT+1)</div>
+                    <div className="text-slate-700 dark:text-slate-300 font-medium">Nigeria (WAT / GMT+1)</div>
                   </div>
                 </div>
 
